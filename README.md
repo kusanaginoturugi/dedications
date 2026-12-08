@@ -1,5 +1,15 @@
 # 八大明王護摩供代理奉納
 
+> [!WARNING]
+> **このリポジトリは運用終了 (2026-12-08)。** Cloudflare Workers 版 [dedications-worker](https://github.com/kusanaginoturugi/dedications-worker) に移行した。
+>
+> - 公開 URL: https://dedications.kusanaginoturugi.workers.dev (旧 `dedications.showway.biz` は Cloudflare の Redirect Rule でここへ 302)
+> - 本番データは 2026-12-08 時点の SQLite を D1 に移した。以後の入力は Worker 版だけ
+> - showway-t4g の `dedications.service` は停止・無効化済み
+> - GitHub Actions の CI (deploy ジョブを含む) は無効化、Dependabot の設定は削除済み
+>
+> 以下は Rails 版を使っていたころの記録として残している。
+
 FAXで届く護摩供申込書を、サインイン済みユーザーが画面入力するRailsアプリです。
 
 ## セットアップ
@@ -56,6 +66,8 @@ bin/rails test
 `mise` 経由なら `mise run test` でも実行できます。
 
 ## 自動デプロイ
+
+**運用終了につき CI ワークフローは無効化済み。push してもデプロイされない。** 以下は当時の手順。
 
 `main` への push で GitHub Actions から本番デプロイできます。
 
